@@ -1,0 +1,29 @@
+= Mock Form B: Wild Bird Avian Influenza Surveillance
+:form-id: MOCK-FORM-B
+:form-version: 1.0.0
+:steward: Mock Domain B (Zoonotic Surveillance Program)
+:status: Illustrative mock-up. Not an NIH-endorsed form.
+
+== CDE B1: Avian Influenza Virus Subtype Detected
+
+[cols="1,3", frame=none, grid=rows]
+|===
+|Question text |Which avian influenza A virus subtype was detected in the sampled bird?
+|Definition |The subtype of influenza A virus detected in a swab or tissue sample from a wild bird.
+|Data type |Value list (select one)
+|Concept |Influenza A virus (organism), SCTID 407479009
+|CDE version |1.0.0
+|===
+
+.Permissible values (v1.0.0)
+[cols="3,3,2", options="header"]
+|===
+|Label |SNOMED CT concept |SCTID
+|H5N1 |Influenza A virus subtype H5N1 (organism) |772827006
+|H5N6 |Influenza A virus subtype H5N6 (organism) |1354813002
+|H5N8 |Influenza A virus subtype H5N8 (organism) |708527000
+|Other H5 subtype, not further specified |Influenza A virus subtype H5 (organism) |446647004
+|===
+
+// DEMO: H5N1 (772827006) and the H5 fallback (446647004) are the SAME concepts
+// referenced by Form A, not copies. v1.1.0 will add the new H5N9 concept here too.
