@@ -1,0 +1,29 @@
+= Mock Form A: Human Avian Influenza Case Investigation
+:form-id: MOCK-FORM-A
+:form-version: 1.0.0
+:steward: Mock Domain A (Respiratory Infectious Disease Study)
+:status: Illustrative mock-up. Not an NIH-endorsed form.
+
+== CDE A1: Influenza A Subtype Identified
+
+[cols="1,3", frame=none, grid=rows]
+|===
+|Question text |Which influenza A virus subtype was identified in the patient specimen?
+|Definition |The subtype of influenza A virus detected in a specimen from the case.
+|Data type |Value list (select one)
+|Concept |Influenza A virus (organism), SCTID 407479009
+|CDE version |1.0.0
+|===
+
+.Permissible values (v1.0.0)
+[cols="3,3,2", options="header"]
+|===
+|Label |SNOMED CT concept |SCTID
+|H1N1 |Influenza A virus subtype H1N1 (organism) |442352004
+|H3N2 |Influenza A virus subtype H3N2 (organism) |446646008
+|H5N1 |Influenza A virus subtype H5N1 (organism) |772827006
+|Other H5 subtype, not further specified |Influenza A virus subtype H5 (organism) |446647004
+|===
+
+// DEMO: v1.0.0 has no precise concept for H5N9, so those cases fall back to
+// the H5 parent (446647004). v1.1.0 will reference a newly authored H5N9 concept.
